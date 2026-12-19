@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'haskell-actions/setup@v2.12.1'
+        - 'haskell-actions/setup@v2.13.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -18,8 +18,8 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'haskell-actions/setup@v2.12.1':
-        ref: 'v2.12.1'
-        commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
+    'haskell-actions/setup@v2.13.0':
+        ref: 'v2.13.0'
+        commit: 'sha1-32491538473d282b03c60123adbd44def9677079'
         owner_id: 75048950
         repo_id: 623796603
